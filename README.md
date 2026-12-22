@@ -42,9 +42,12 @@ Developed web applications, e-commerce platforms, and database-driven business s
 
 ## Certifications & Professional Development
 
-![AWS Certified Solutions Architect Associate](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+<img src="https://images.credly.com/size/100x100/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="100" alt="AWS Certified Solutions Architect Associate" />
 
-![Claude Certified Architect Foundations In Progress](https://img.shields.io/badge/Claude%20Certified%20Architect%20Foundations-In%20Progress-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+**AWS Certified Solutions Architect – Associate**
+
+**Claude Certified Architect – Foundations**  
+Anthropic — Currently in progress
 
 ## Independent Projects
 
